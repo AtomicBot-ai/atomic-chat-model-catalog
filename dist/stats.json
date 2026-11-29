@@ -1,5 +1,5 @@
 {
-  "total_models": 3352,
+  "total_models": 3353,
   "by_org": {
     "bartowski": 600,
     "unsloth": 415,
@@ -24,7 +24,7 @@
     "prince-canuma": 1,
     "apple": 16,
     "Goekdeniz-Guelmez": 46,
-    "AtomicChat": 136
+    "AtomicChat": 137
   },
   "by_org_skipped": {
     "bartowski": 0,
@@ -53,8 +53,8 @@
     "AtomicChat": 4
   },
   "mlx_models": 827,
-  "gguf_models": 2483,
-  "elapsed_seconds": 1361.15,
+  "gguf_models": 2484,
+  "elapsed_seconds": 1361.28,
   "quant_id_collisions": {
     "detected": 680,
     "renamed": 1385
