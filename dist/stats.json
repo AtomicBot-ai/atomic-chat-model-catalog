@@ -1,15 +1,15 @@
 {
-  "total_models": 3372,
+  "total_models": 3385,
   "by_org": {
     "bartowski": 600,
     "unsloth": 416,
     "mradermacher": 400,
     "ubergarm": 36,
     "lmstudio-community": 200,
-    "MaziyarPanahi": 191,
+    "MaziyarPanahi": 200,
     "QuantFactory": 200,
-    "ggml-org": 253,
-    "Qwen": 89,
+    "ggml-org": 255,
+    "Qwen": 88,
     "microsoft": 6,
     "meta-llama": 0,
     "mistralai": 11,
@@ -24,7 +24,7 @@
     "prince-canuma": 1,
     "apple": 16,
     "Goekdeniz-Guelmez": 54,
-    "AtomicChat": 147
+    "AtomicChat": 150
   },
   "by_org_skipped": {
     "bartowski": 0,
@@ -52,11 +52,11 @@
     "Goekdeniz-Guelmez": 0,
     "AtomicChat": 4
   },
-  "mlx_models": 829,
-  "gguf_models": 2501,
-  "elapsed_seconds": 1368.89,
+  "mlx_models": 831,
+  "gguf_models": 2512,
+  "elapsed_seconds": 1374.17,
   "quant_id_collisions": {
-    "detected": 666,
-    "renamed": 1357
+    "detected": 683,
+    "renamed": 1391
   }
 }
