@@ -15,7 +15,7 @@
     "mistralai": 11,
     "google": 20,
     "deepseek-ai": 0,
-    "nvidia": 15,
+    "nvidia": 16,
     "NousResearch": 23,
     "allenai": 12,
     "cognitivecomputations": 0,
@@ -23,7 +23,7 @@
     "mlx-community": 582,
     "prince-canuma": 1,
     "apple": 16,
-    "Goekdeniz-Guelmez": 54,
+    "Goekdeniz-Guelmez": 53,
     "AtomicChat": 150
   },
   "by_org_skipped": {
@@ -52,9 +52,9 @@
     "Goekdeniz-Guelmez": 0,
     "AtomicChat": 4
   },
-  "mlx_models": 831,
-  "gguf_models": 2512,
-  "elapsed_seconds": 1374.17,
+  "mlx_models": 830,
+  "gguf_models": 2514,
+  "elapsed_seconds": 1374.04,
   "quant_id_collisions": {
     "detected": 683,
     "renamed": 1391
