@@ -1,8 +1,9 @@
 {
   "$schema": "./schema.orgs.json",
   "schema_version": 1,
-  "updated_at": "2026-05-29T10:49:00Z",
+  "updated_at": "2026-12-07T10:28:55Z",
   "orgs": [
+    { "name": "AtomicChat", "priority_boost": 10 },
     { "name": "bartowski", "priority_boost": 1.3, "min_downloads": 200, "max_repos": 600 },
     { "name": "unsloth", "priority_boost": 1.3, "min_downloads": 200, "max_repos": 600 },
     { "name": "mradermacher", "priority_boost": 1.2, "min_downloads": 500, "max_repos": 400 },
@@ -29,8 +30,6 @@
     { "name": "prince-canuma", "min_downloads": 50, "max_repos": 200 },
     { "name": "apple", "min_downloads": 50, "max_repos": 100 },
     { "name": "Goekdeniz-Guelmez", "min_downloads": 50, "max_repos": 100 },
-
-    { "name": "AtomicChat", "priority_boost": 2.0 },
 
     { "name": "TheBloke", "active": false },
     { "name": "janhq", "active": false }
