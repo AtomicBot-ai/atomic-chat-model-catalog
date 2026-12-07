@@ -102,6 +102,7 @@ class OrgConfig:
     tags_required: tuple[str, ...] = ()
     library_required: str | None = None
     max_repos: int | None = None
+    repos: tuple[str, ...] = ()
 
     @classmethod
     def from_raw(cls, raw: dict[str, Any]) -> OrgConfig:
@@ -113,6 +114,7 @@ class OrgConfig:
             tags_required=tuple(str(t) for t in raw.get("tags_required", [])),
             library_required=raw.get("library_required"),
             max_repos=raw.get("max_repos"),
+            repos=tuple(raw.get("repos", ())),
         )
 
 
@@ -636,34 +638,24 @@ async def scrape_org(
     ``asyncio.gather(return_exceptions=True)`` for symmetry on the detail
     path.
     """
-    try:
-        listing = await list_models_for_org(client, org)
-    except RateLimited as exc:
-        logger.warning(
-            "%s -- listing rate-limited, skipping this run: %s", org.name, exc
-        )
-        return [], 0
-    candidates = first_pass_filter(listing, org)
-    logger.info(
-        "%s -- %d candidates after first-pass filter (from %d total)",
-        org.name,
-        len(candidates),
-        len(listing),
-    )
+    if org.repos:
+        repo_ids = [f"{org.name}/{name}" for name in org.repos]
+    else:
+        try:
+            listing = await list_models_for_org(client, org)
+        except RateLimited as exc:
+            logger.warning("%s -- listing rate-limited, skipping this run: %s", org.name, exc)
+            return [], 0
+        candidates = first_pass_filter(listing, org)
+        repo_ids = [c.get("modelId") or c["id"] for c in candidates]
+        logger.info("%s -- kept %d of %d listed repos", org.name, len(repo_ids), len(listing))
 
-    tasks = [
-        fetch_repo_detail(
-            client,
-            c.get("modelId") or c.get("id") or "",
-            sem=detail_sem,
-        )
-        for c in candidates
-    ]
+    tasks = [fetch_repo_detail(client, repo_id, sem=detail_sem) for repo_id in repo_ids]
     details = await asyncio.gather(*tasks)
     out: list[dict[str, Any]] = []
     skipped = 0
     for detail in details:
-        if detail is None:
+        if detail is None or detail.get("private") or detail.get("disabled"):
             skipped += 1
             continue
         model = build_catalog_model(detail)

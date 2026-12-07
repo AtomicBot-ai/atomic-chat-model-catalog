@@ -28,7 +28,21 @@
       "type": "object",
       "required": ["name"],
       "additionalProperties": false,
+      "if": { "required": ["repos"] },
+      "then": {
+        "not": { "anyOf": [
+          { "required": ["min_downloads"] }, { "required": ["max_repos"] },
+          { "required": ["tags_required"] }, { "required": ["library_required"] }
+        ] }
+      },
       "properties": {
+        "repos": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[A-Za-z0-9_][A-Za-z0-9._-]*$" },
+          "description": "Refresh only these public repositories from this owner. Names exclude the owner prefix."
+        },
         "name": {
           "type": "string",
           "minLength": 1,

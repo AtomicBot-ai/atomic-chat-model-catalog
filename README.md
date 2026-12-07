@@ -84,6 +84,14 @@ https://github.com/AtomicBot-ai/atomic-chat-model-catalog/releases/latest/downlo
 | `tags_required`   | no       | Skip repos that do not carry ALL of these tags.                                               |
 | `library_required`| no       | Optional exact-match on HF `library_name` (e.g. `"mlx"`).                                     |
 | `max_repos`       | no       | Cap on the number of repos kept after sorting by downloads (top-N).                           |
+| `repos`           | no       | Exact repository names under this owner. The scraper refreshes their public file lists directly. Use this field without listing filters. |
+
+The November 2026 selection includes the 100 highest-download repositories with GGUF
+weights and the 100 highest-download MLX repositories with safetensors, using the
+monthly counter in the [December 1 Hub metadata snapshot](https://huggingface.co/datasets/cfahlgren1/hub-stats/tree/9e96c0a7630e523e44515b294700190788a5457d).
+For publishers outside the existing organization list, `repos` selects individual
+builds. AtomicChat continues to use organization-wide discovery. The download count
+shown in the app follows each refresh.
 
 ### Why these orgs?
 

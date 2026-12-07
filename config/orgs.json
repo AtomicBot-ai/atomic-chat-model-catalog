@@ -1,8 +1,9 @@
 {
   "$schema": "./schema.orgs.json",
   "schema_version": 1,
-  "updated_at": "2026-05-29T10:49:00Z",
+  "updated_at": "2026-12-07T10:46:33Z",
   "orgs": [
+    { "name": "AtomicChat", "priority_boost": 10 },
     { "name": "bartowski", "priority_boost": 1.3, "min_downloads": 200, "max_repos": 600 },
     { "name": "unsloth", "priority_boost": 1.3, "min_downloads": 200, "max_repos": 600 },
     { "name": "mradermacher", "priority_boost": 1.2, "min_downloads": 500, "max_repos": 400 },
@@ -30,7 +31,169 @@
     { "name": "apple", "min_downloads": 50, "max_repos": 100 },
     { "name": "Goekdeniz-Guelmez", "min_downloads": 50, "max_repos": 100 },
 
-    { "name": "AtomicChat", "priority_boost": 2.0 },
+    { "name": "0bserverx", "repos": ["Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF"] },
+    { "name": "abenzerps", "repos": ["Qwen-Image-2.1-Turbo-Quantized"] },
+    {
+      "name": "AEON-7",
+      "repos": [
+        "Gemma-4-12B-it-AEON-Abliterated-MLX-8bit",
+        "Gemma-4-12B-it-AEON-Abliterated-MLXFP4",
+        "Qwen3.6-27B-AEON-Ultimate-Uncensored-Multimodal-MLX-8bit",
+        "Qwen3.6-27B-AEON-Ultimate-Uncensored-Multimodal-MLX-FP4"
+      ]
+    },
+    {
+      "name": "agentionai",
+      "repos": [
+        "Qwen3.8-Flash-Next-Gyro-GGUF",
+        "Qwen3.8-Flash-Next-Gyro-abliterated-Huihui-GGUF"
+      ]
+    },
+    { "name": "audio-cpp", "repos": ["audio.cpp-gguf"] },
+    { "name": "bottlecapai", "repos": ["ThinkingCap-Qwen3.8-27B-GGUF"] },
+    { "name": "byteshape", "repos": ["Qwen3.8-27B-GGUF"] },
+    { "name": "cdiamond", "repos": ["Qwen3.8-27B-iMatrix-NVFP4-MTP-GGUF"] },
+    { "name": "city96", "repos": ["umt5-xxl-encoder-gguf"] },
+    {
+      "name": "DavidAU",
+      "repos": [
+        "LFM2.5-24B-A2B-Turbo-Brilliance-50X-NEO-MAX-Imatrix-GGUF",
+        "Qwen3.5-9B-The-Defiant-Fable-Uncensored-Heretic-NEO-IMATRIX-MAX-MTP-GGUF",
+        "Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+        "Qwen3.8-27B-Turbo-Brilliance-50X-Reasoning-Instruct-NEO-MAX-MTP-GGUF"
+      ]
+    },
+    {
+      "name": "DeepBeepMeep",
+      "repos": [
+        "MiniMax-H3",
+        "Wan2.1"
+      ]
+    },
+    { "name": "drbaph", "repos": ["Higgs-Audio-v3-Studio"] },
+    { "name": "empero-ai", "repos": ["Qwen3.8-35B-A3B-Distill-GGUF"] },
+    { "name": "farbodtavakkoli", "repos": ["OTel-2.0-Decision-26B-A4B-4bit"] },
+    {
+      "name": "handy-computer",
+      "repos": [
+        "Qwen3-ASR-1.7B-gguf",
+        "parakeet-tdt-0.6b-v3-gguf",
+        "parakeet-ultra-gguf",
+        "parakeet-unified-en-0.6b-gguf",
+        "whisper-large-v3-gguf"
+      ]
+    },
+    {
+      "name": "HauhauCS",
+      "repos": [
+        "Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive",
+        "Qwen3.8-27B-Uncensored-HauhauCS-Aggressive-MTP-GGUF"
+      ]
+    },
+    {
+      "name": "huihui-ai",
+      "repos": [
+        "Huihui-Qwen3.6-35B-A3B-abliterated-MTP-GGUF",
+        "Huihui-Qwen3.8-27B-abliterated-GGUF",
+        "Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF"
+      ]
+    },
+    {
+      "name": "ISTA-DASLab",
+      "repos": [
+        "DeepSeek-V4.1-Flash-1017-GSQ-RCO-GGUF",
+        "Qwen3.8-27B-GSQ-RCO-GGUF",
+        "Qwen3.8-Flash-Next-GSQ-RCO-Coder-GGUF",
+        "Qwen3.8-Flash-Next-GSQ-RCO-GGUF"
+      ]
+    },
+    { "name": "jegreene", "repos": ["Swift-1.5-Qwen3.8-27B-heretic-GSQ-RCO-GGUF"] },
+    { "name": "JonathanColetti", "repos": ["Qwen3.8-27B-Uncensored-GGUF"] },
+    { "name": "mflux-community", "repos": ["flux2-klein-4b-mflux-q4"] },
+    { "name": "migtissera", "repos": ["Tess-4.5-27B-GGUF"] },
+    { "name": "mixedbread-ai", "repos": ["mxbai-embed-large-v1"] },
+    { "name": "nerkyor", "repos": ["Qwen3.8-27B-Coder390-EfficientThink-Opus5.5-GPT6Astra-Grok4.7-DSV4Pro-K3-SFT-RLOO-MTP-DFlash2"] },
+    { "name": "NexVeridian", "repos": ["Qwen3-Coder-Next-8bit"] },
+    { "name": "nightmedia", "repos": ["Qwen3.6-35B-A3B-Fable-Holo3.1-Qwopus-KAT-Coder-C-qx86-hi-mlx"] },
+    { "name": "OBLITERATUS", "repos": ["Qwen3.8-27B-OBLITERATED"] },
+    {
+      "name": "ornith-ai",
+      "repos": [
+        "Ornith-1.0-35B-GGUF",
+        "Ornith-1.0-9B-GGUF",
+        "Ornith-1.5-35B-A3B-GGUF",
+        "Ornith-1.5-35B-A3B-MLX",
+        "Ornith-1.5-35B-A3B-MLX-4bit",
+        "Ornith-1.5-35B-A3B-MLX-6bit",
+        "Ornith-1.5-35B-A3B-MLX-8bit",
+        "Ornith-1.5-397B-GGUF",
+        "Ornith-1.5-9B-GGUF",
+        "Ornith-1.5-9B-MLX",
+        "Ornith-1.5-9B-MLX-4bit",
+        "Ornith-1.5-9B-MLX-6bit",
+        "Ornith-1.5-9B-MLX-8bit"
+      ]
+    },
+    { "name": "OsaurusAI", "repos": ["Diplodocus-preview-GGUF"] },
+    { "name": "peasantsmith", "repos": ["GLM-5.3-Flash-Maya-GGUF"] },
+    {
+      "name": "peculiar-ragdoll",
+      "repos": [
+        "Cyber-Tiel-Coder-35B-A3B-GGUF-MTP",
+        "Dirk-Qwen3.8-27B-GGUF",
+        "Sharp-Spark-X2.5-4B-GGUF",
+        "Tiel-Coder-35B-A3B-GGUF-MTP"
+      ]
+    },
+    { "name": "pnnbao-ump", "repos": ["VieNeu-TTS-v3-Turbo"] },
+    {
+      "name": "prism-ml",
+      "repos": [
+        "Bonsai-27B-mlx-1bit",
+        "Ternary-Bonsai-2-27B-gguf",
+        "Ternary-Bonsai-2-2B-gguf",
+        "Ternary-Bonsai-2-9B-gguf",
+        "Ternary-Bonsai-27B-mlx-2bit"
+      ]
+    },
+    { "name": "QuantStack", "repos": ["Wan2.2-I2V-A14B-GGUF"] },
+    { "name": "rapid-mlx", "repos": ["Ling-3.0-tiny-MLX-4bit"] },
+    { "name": "rippertnt", "repos": ["HyperCLOVAX-SEED-Text-Instruct-1.5B-Q4_K_M-GGUF"] },
+    { "name": "Runpod", "repos": ["FLUX.2-klein-4B-mflux-4bit"] },
+    { "name": "Sawfwair", "repos": ["Qwen3.8-Flash-Next-MLX-Mixed-2bit"] },
+    { "name": "SC117", "repos": ["Qwen3.8-Flash-Next-GSQ-RCO-abliterated-GGUF"] },
+    {
+      "name": "Serveurperso",
+      "repos": [
+        "ACE-Step-1.5-GGUF",
+        "Qwen3-TTS-GGUF",
+        "YuE2-GGUF"
+      ]
+    },
+    { "name": "sh0wie", "repos": ["Qwen3.8-Flash-Next-REAP-288-MLX-4bit"] },
+    { "name": "tencent", "repos": ["Hy-MT2-7B-GGUF"] },
+    { "name": "TensorFold", "repos": ["Qwen3.8-Flash-Next-MLX-4bit"] },
+    { "name": "theforecastingcompany", "repos": ["t0-gamma"] },
+    { "name": "ttindall", "repos": ["Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF"] },
+    {
+      "name": "turintech",
+      "repos": [
+        "Qwen3.5-4B-Artemis-GGUF",
+        "Qwen3.5-9B-Artemis-GGUF",
+        "gemma-4-E2B-it-Artemis-GGUF",
+        "gemma-4-E4B-it-Artemis-GGUF"
+      ]
+    },
+    {
+      "name": "ukisai",
+      "repos": [
+        "Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
+        "Swift-1.5-Qwen3.8-Flash-Next-GSQ-RCO-GGUF"
+      ]
+    },
+    { "name": "VideoRebirthAI", "repos": ["hyperflow-h3-flash"] },
+    { "name": "XHToken", "repos": ["Spark-X2.6-4B-GGUF"] },
+    { "name": "Youssofal", "repos": ["Qwen3.8-Flash-Next-MTPLX-Optimized-Speed"] },
 
     { "name": "TheBloke", "active": false },
     { "name": "janhq", "active": false }
