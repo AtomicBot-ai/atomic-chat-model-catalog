@@ -1,7 +1,7 @@
 {
-  "total_models": 3496,
+  "total_models": 3498,
   "by_org": {
-    "AtomicChat": 160,
+    "AtomicChat": 162,
     "bartowski": 600,
     "unsloth": 420,
     "mradermacher": 400,
@@ -153,8 +153,8 @@
     "Youssofal": 0
   },
   "mlx_models": 866,
-  "gguf_models": 2592,
-  "elapsed_seconds": 1418.64,
+  "gguf_models": 2594,
+  "elapsed_seconds": 1419.25,
   "quant_id_collisions": {
     "detected": 686,
     "renamed": 1397
