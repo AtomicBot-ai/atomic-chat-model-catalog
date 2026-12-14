@@ -1,11 +1,11 @@
 {
-  "total_models": 3503,
+  "total_models": 3507,
   "by_org": {
     "AtomicChat": 164,
     "bartowski": 600,
     "unsloth": 420,
     "mradermacher": 400,
-    "ubergarm": 39,
+    "ubergarm": 42,
     "lmstudio-community": 200,
     "MaziyarPanahi": 200,
     "QuantFactory": 200,
@@ -24,7 +24,7 @@
     "mlx-community": 583,
     "prince-canuma": 1,
     "apple": 15,
-    "Goekdeniz-Guelmez": 54,
+    "Goekdeniz-Guelmez": 55,
     "0bserverx": 1,
     "abenzerps": 1,
     "AEON-7": 4,
@@ -153,8 +153,8 @@
     "Youssofal": 0
   },
   "mlx_models": 864,
-  "gguf_models": 2600,
-  "elapsed_seconds": 1420.78,
+  "gguf_models": 2604,
+  "elapsed_seconds": 1422.8,
   "quant_id_collisions": {
     "detected": 685,
     "renamed": 1395
