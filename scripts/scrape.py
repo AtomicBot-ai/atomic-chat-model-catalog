@@ -555,6 +555,21 @@ def build_catalog_model(repo: dict[str, Any]) -> dict[str, Any] | None:
         "tags_normalized": normalize_tags(repo, siblings),
         "readme": _resolve("README.md"),
     }
+    # Preserve exact per-file integrity data before the UI combines GGUF shards.
+    # A display size such as "2.5 GB" cannot identify a resumable partial.
+    if (repo.get("private") is False and not repo.get("gated") and
+            not re.search("uncensored|abliterated", model_id, re.IGNORECASE)):
+        public_files = []
+        for sibling in gguf_files + safetensors:
+            digest = (sibling.get("lfs") or {}).get("sha256")
+            size = _size(sibling)
+            path = sibling["rfilename"]
+            if (isinstance(size, int) and size > 0 and isinstance(digest, str)
+                    and re.fullmatch(r"[a-f0-9]{64}", digest)
+                    and not re.search("uncensored|abliterated", path, re.IGNORECASE)):
+                public_files.append({"path": path, "size": size, "sha256": digest})
+        if public_files:
+            model["public_files"] = public_files
     if repo.get("library_name"):
         model["library_name"] = repo["library_name"]
     if repo.get("createdAt"):
