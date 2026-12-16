@@ -49,6 +49,19 @@
           "pattern": "^[a-f0-9]{40}$",
           "description": "Full commit shared by file metadata and URLs; absent only in legacy snapshots."
         },
+        "public_files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["path", "size", "sha256"],
+            "additionalProperties": false,
+            "properties": {
+              "path": { "type": "string", "minLength": 1 },
+              "size": { "type": "integer", "minimum": 1 },
+              "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+            }
+          }
+        },
         "developer": { "type": "string" },
         "description": { "type": "string" },
         "downloads": { "type": "integer", "minimum": 0 },

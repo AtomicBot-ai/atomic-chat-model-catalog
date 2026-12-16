@@ -21,6 +21,13 @@ Anything outside the whitelist is still reachable in-app via Hugging Face
 fallback (direct `owner/repo` lookup, plus auto-fallback search when local
 hits are sparse).
 
+The optional `public_files` list records paths, byte counts and SHA-256
+digests from the same public HF revision as the discovery card. It keeps
+individual GGUF shards, projectors and safetensors weights separate so the
+desktop client can verify a ModelScope copy even when HF metadata is
+unreachable. Private, gated, Uncensored and abliterated sources are excluded.
+An MLX installation still needs a complete file tree including its configs.
+
 ---
 
 ## Repo layout
