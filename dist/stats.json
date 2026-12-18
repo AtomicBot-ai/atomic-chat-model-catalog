@@ -1,7 +1,7 @@
 {
-  "total_models": 3526,
+  "total_models": 3530,
   "by_org": {
-    "AtomicChat": 172,
+    "AtomicChat": 174,
     "bartowski": 600,
     "unsloth": 421,
     "mradermacher": 400,
@@ -9,7 +9,7 @@
     "lmstudio-community": 200,
     "MaziyarPanahi": 200,
     "QuantFactory": 200,
-    "ggml-org": 261,
+    "ggml-org": 263,
     "Qwen": 89,
     "microsoft": 6,
     "meta-llama": 0,
@@ -153,8 +153,8 @@
     "Youssofal": 0
   },
   "mlx_models": 866,
-  "gguf_models": 2621,
-  "elapsed_seconds": 1429.59,
+  "gguf_models": 2625,
+  "elapsed_seconds": 1431.21,
   "quant_id_collisions": {
     "detected": 694,
     "renamed": 1414
