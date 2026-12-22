@@ -154,7 +154,7 @@
   },
   "mlx_models": 864,
   "gguf_models": 2641,
-  "elapsed_seconds": 1436.81,
+  "elapsed_seconds": 1436.85,
   "quant_id_collisions": {
     "detected": 683,
     "renamed": 1392
