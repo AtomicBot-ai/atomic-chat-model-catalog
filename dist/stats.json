@@ -1,5 +1,5 @@
 {
-  "total_models": 3542,
+  "total_models": 3541,
   "by_org": {
     "AtomicChat": 176,
     "bartowski": 600,
@@ -16,14 +16,14 @@
     "mistralai": 11,
     "google": 20,
     "deepseek-ai": 0,
-    "nvidia": 16,
+    "nvidia": 17,
     "NousResearch": 25,
     "allenai": 12,
     "cognitivecomputations": 0,
     "LiquidAI": 100,
     "mlx-community": 583,
     "prince-canuma": 1,
-    "apple": 14,
+    "apple": 12,
     "Goekdeniz-Guelmez": 61,
     "0bserverx": 1,
     "abenzerps": 1,
@@ -152,9 +152,9 @@
     "XHToken": 0,
     "Youssofal": 0
   },
-  "mlx_models": 859,
-  "gguf_models": 2646,
-  "elapsed_seconds": 1437.36,
+  "mlx_models": 854,
+  "gguf_models": 2648,
+  "elapsed_seconds": 1437.03,
   "quant_id_collisions": {
     "detected": 683,
     "renamed": 1392
