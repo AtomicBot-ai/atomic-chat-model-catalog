@@ -1,5 +1,5 @@
 {
-  "total_models": 3552,
+  "total_models": 3553,
   "by_org": {
     "AtomicChat": 182,
     "bartowski": 600,
@@ -24,7 +24,7 @@
     "mlx-community": 583,
     "prince-canuma": 1,
     "apple": 11,
-    "Goekdeniz-Guelmez": 67,
+    "Goekdeniz-Guelmez": 68,
     "0bserverx": 1,
     "abenzerps": 1,
     "AEON-7": 4,
@@ -152,11 +152,11 @@
     "XHToken": 0,
     "Youssofal": 0
   },
-  "mlx_models": 851,
-  "gguf_models": 2662,
-  "elapsed_seconds": 1441.98,
+  "mlx_models": 850,
+  "gguf_models": 2664,
+  "elapsed_seconds": 1442.42,
   "quant_id_collisions": {
-    "detected": 683,
-    "renamed": 1392
+    "detected": 699,
+    "renamed": 1424
   }
 }
