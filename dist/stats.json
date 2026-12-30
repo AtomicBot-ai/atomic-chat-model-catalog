@@ -1,5 +1,5 @@
 {
-  "total_models": 3555,
+  "total_models": 3556,
   "by_org": {
     "AtomicChat": 182,
     "bartowski": 600,
@@ -16,7 +16,7 @@
     "mistralai": 11,
     "google": 20,
     "deepseek-ai": 0,
-    "nvidia": 17,
+    "nvidia": 18,
     "NousResearch": 25,
     "allenai": 12,
     "cognitivecomputations": 0,
@@ -153,8 +153,8 @@
     "Youssofal": 0
   },
   "mlx_models": 850,
-  "gguf_models": 2666,
-  "elapsed_seconds": 1443.77,
+  "gguf_models": 2667,
+  "elapsed_seconds": 1443.5,
   "quant_id_collisions": {
     "detected": 699,
     "renamed": 1424
