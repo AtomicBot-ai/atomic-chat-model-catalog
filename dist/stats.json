@@ -1,7 +1,7 @@
 {
   "total_models": 3557,
   "by_org": {
-    "AtomicChat": 182,
+    "AtomicChat": 183,
     "bartowski": 600,
     "unsloth": 423,
     "mradermacher": 400,
@@ -21,7 +21,7 @@
     "allenai": 12,
     "cognitivecomputations": 0,
     "LiquidAI": 100,
-    "mlx-community": 583,
+    "mlx-community": 582,
     "prince-canuma": 1,
     "apple": 12,
     "Goekdeniz-Guelmez": 70,
@@ -77,7 +77,7 @@
     "Youssofal": 1
   },
   "by_org_skipped": {
-    "AtomicChat": 6,
+    "AtomicChat": 7,
     "bartowski": 0,
     "unsloth": 0,
     "mradermacher": 0,
@@ -97,7 +97,7 @@
     "allenai": 0,
     "cognitivecomputations": 0,
     "LiquidAI": 0,
-    "mlx-community": 17,
+    "mlx-community": 18,
     "prince-canuma": 0,
     "apple": 2,
     "Goekdeniz-Guelmez": 0,
@@ -152,9 +152,9 @@
     "XHToken": 0,
     "Youssofal": 0
   },
-  "mlx_models": 848,
-  "gguf_models": 2669,
-  "elapsed_seconds": 1443.91,
+  "mlx_models": 847,
+  "gguf_models": 2670,
+  "elapsed_seconds": 1444.79,
   "quant_id_collisions": {
     "detected": 699,
     "renamed": 1424
