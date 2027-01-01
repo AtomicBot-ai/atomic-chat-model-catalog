@@ -1,7 +1,7 @@
 {
-  "total_models": 3557,
+  "total_models": 3562,
   "by_org": {
-    "AtomicChat": 183,
+    "AtomicChat": 189,
     "bartowski": 600,
     "unsloth": 423,
     "mradermacher": 400,
@@ -24,7 +24,7 @@
     "mlx-community": 582,
     "prince-canuma": 1,
     "apple": 12,
-    "Goekdeniz-Guelmez": 70,
+    "Goekdeniz-Guelmez": 69,
     "0bserverx": 1,
     "abenzerps": 1,
     "AEON-7": 4,
@@ -77,7 +77,7 @@
     "Youssofal": 1
   },
   "by_org_skipped": {
-    "AtomicChat": 7,
+    "AtomicChat": 6,
     "bartowski": 0,
     "unsloth": 0,
     "mradermacher": 0,
@@ -152,9 +152,9 @@
     "XHToken": 0,
     "Youssofal": 0
   },
-  "mlx_models": 847,
-  "gguf_models": 2670,
-  "elapsed_seconds": 1444.79,
+  "mlx_models": 846,
+  "gguf_models": 2676,
+  "elapsed_seconds": 1446.42,
   "quant_id_collisions": {
     "detected": 699,
     "renamed": 1424
